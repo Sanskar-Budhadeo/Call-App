@@ -1,0 +1,57 @@
+.body{
+  margin: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.card{
+  width: 200px;
+  height: 200px;
+  background-color: black;
+  padding: 10px;
+  background-color: black;
+  border-radius: 5%;
+  margin: 5px;
+}
+
+.card .top{
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
+
+ .top img{
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+}
+
+.center{
+  color: white;
+}
+
+.bottom{
+  display: flex;
+  justify-content: center;
+}
+
+.bottom button{
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 5px 10px;
+}
+
+.headSpace{
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+}
+
+
+
+
+
